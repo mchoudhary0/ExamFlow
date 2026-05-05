@@ -1,0 +1,53 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Google Sans", "Outfit", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Material 3 inspired colors */
+  --color-md-primary: #0061A4;
+  --color-md-on-primary: #FFFFFF;
+  --color-md-primary-container: #D1E4FF;
+  --color-md-on-primary-container: #001D36;
+  
+  --color-md-secondary: #535F70;
+  --color-md-on-secondary: #FFFFFF;
+  --color-md-secondary-container: #D7E3F7;
+  --color-md-on-secondary-container: #101C2B;
+  
+  --color-md-surface: #F8F9FF;
+  --color-md-on-surface: #191C20;
+  --color-md-surface-variant: #DFE2EB;
+  --color-md-on-surface-variant: #43474E;
+  
+  --color-md-outline: #73777F;
+}
+
+.google-sans-custom {
+  font-family: "Google Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+  font-variation-settings:
+    "GRAD" 0;
+}
+
+@layer base {
+  body {
+    @apply bg-md-surface text-md-on-surface font-sans antialiased;
+  }
+}
+
+/* Custom MD3 Shadows */
+.md-shadow-1 {
+  box-shadow: 0px 1px 2px rgba(0, 0, 0, 0.3), 0px 1px 3px 1px rgba(0, 0, 0, 0.15);
+}
+
+.md-shadow-2 {
+  box-shadow: 0px 1px 2px rgba(0, 0, 0, 0.3), 0px 2px 6px 2px rgba(0, 0, 0, 0.15);
+}
+
+.md-shadow-3 {
+  box-shadow: 0px 4px 8px 3px rgba(0, 0, 0, 0.15), 0px 1px 3px rgba(0, 0, 0, 0.3);
+}
